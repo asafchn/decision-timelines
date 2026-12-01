@@ -1,0 +1,10 @@
+{
+  "name": "decision-timelines",
+  "version": "0.1.0",
+  "description": "Pins the few hard-to-reverse decisions in a software plan and shows each one's long-term effects in plain language before code is written.",
+  "author": {
+    "name": "asafchn"
+  },
+  "repository": "https://github.com/asafchn/decision-timelines",
+  "keywords": ["architecture", "planning", "design", "decisions"]
+}

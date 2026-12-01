@@ -1,0 +1,13 @@
+{
+  "name": "asafchn",
+  "owner": {
+    "name": "asafchn"
+  },
+  "plugins": [
+    {
+      "name": "decision-timelines",
+      "source": "./",
+      "description": "Pins the few hard-to-reverse decisions in a software plan and shows each one's long-term effects in plain language before code is written."
+    }
+  ]
+}
